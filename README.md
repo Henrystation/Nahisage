@@ -89,7 +89,7 @@ Nahisage 是一款本地 LaTeX 论文编辑器。你可以在分页纸张上直�
 
 <img src="images/feedback-wechat.png" width="270" alt="Nahisage 用户反馈微信群二维码">
 
-用微信扫码，或保存图片后在微信「扫一扫」里从相册选择。**本期二维码在 2026 年 11 月 24 日前有效**。过期后请回到本页查看新码，也可以通过 [GitHub Issues](https://github.com/Henrystation/Nahisage/issues) 反馈。
+用微信扫码，或保存图片后在微信「扫一扫」里从相册选择。**本期二维码在 2026 年 12 月 6 日前有效**。过期后请回到本页查看新码，也可以通过 [GitHub Issues](https://github.com/Henrystation/Nahisage/issues) 反馈。
 
 欢迎通过本仓库的 Issues 提交问题或建议。描述时尽量提供：
 
