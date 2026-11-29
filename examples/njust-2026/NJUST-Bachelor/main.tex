@@ -1,0 +1,39 @@
+% !TeX program = xelatex
+% 南京理工大学本科毕业设计（论文）LaTeX 起稿示例
+\documentclass[UTF8,twoside,openany,AutoFakeBold]{sty/njustUndergrad}
+\usepackage[njust]{sty/commons}
+\usepackage{sty/custom}
+\bibliographystyle{gbt7714-2025-numeric}
+\usepackage{pifont}
+\usepackage[perpage,symbol*]{footmisc}
+\DefineFNsymbols{circled}{{\ding{192}}{\ding{193}}{\ding{194}}{\ding{195}}{\ding{196}}{\ding{197}}{\ding{198}}{\ding{199}}{\ding{200}}{\ding{201}}}
+\setfnsymbol{circled}
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{%
+  \setmainfont{TeX Gyre Termes}
+  \PackageWarningNoLine{njustUndergrad}{Times New Roman is unavailable; using TeX Gyre Termes}%
+}
+\hypersetup{pdftitle={南京理工大学本科毕业设计（论文）起稿示例},pdfauthor={},pdfsubject={},pdfkeywords={}}
+
+\begin{document}
+% 封页和背页不印页码。小写字母仅用于区别 PDF 的页标签。
+\pagenumbering{alph}
+\hypersetup{pageanchor=false}
+\input{tex/cover}
+\frontmatter
+\hypersetup{pageanchor=true}
+\input{tex/abstract}
+\tableofcontents
+% 图表较多时，取消下面一行的注释生成图表清单。
+% \listoffiguresandtables
+
+\mainmatter
+\input{tex/introduction}
+\input{tex/method}
+\input{tex/conclusion}
+
+\input{tex/thanks}
+\bibliography{bib/references}
+% 若无附录，注释下面两行。
+\appendix
+\input{tex/appendix}
+\end{document}

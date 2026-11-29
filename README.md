@@ -12,6 +12,14 @@ Nahisage 是一款本地 LaTeX 论文编辑器。你可以在分页纸张上直�
 
 建议先使用论文副本体验。安装包未签名。无需提前安装 TeX：软件内提供环境检查和两步安装指引，已有可用环境也可直接接入。请下载 `.exe` 安装包；GitHub 自动生成的 Source code 压缩包仅包含本公开介绍仓库的内容。
 
+## 南京理工大学 2026 本科毕设模板
+
+**[南京理工大学 2026 本科毕设模板 · 下载完整工程 ZIP](https://raw.githubusercontent.com/Henrystation/Nahisage/main/examples/njust-2026/NJUST-Bachelor-Template.zip)**
+
+[查看 main.tex](examples/njust-2026/NJUST-Bachelor/main.tex) · [工程说明与编译方法](examples/njust-2026) · [第 24、49 集填写示例 ZIP](https://raw.githubusercontent.com/Henrystation/Nahisage/main/examples/njust-2026/NJUST-2026-LaTeX-Examples-EP24-EP49.zip)
+
+解压完整 ZIP 后打开 `NJUST-Bachelor/main.tex`。包内含章节、图片、版式、参考文献、使用说明和许可证。
+
 ## 实机界面展示
 
 下图为 1.1.0 实际打包版运行界面：左侧是可编辑纸张，右侧是当前内容编译后的 PDF，使用自编演示文档。也可切换为源码与可视化并排编辑。

@@ -1,0 +1,25 @@
+\chapter{测量方法与结果}
+\label{chap:method}
+
+\section{计算与比较}
+设第 $i$ 次读数为 $x_i$，读数的总次数为 $n$。算术平均值由式~\eqref{eq:mean} 计算。
+\begin{equation}
+  \bar{x}=\frac{1}{n}\sum_{i=1}^{n}x_i .
+  \label{eq:mean}
+\end{equation}
+三次示例读数见表~\ref{tab:measurements}。负偏差表示该次读数低于平均值。
+\begin{table}[htbp]
+  \centering
+  \caption{长度读数与相对平均值的偏差}
+  \label{tab:measurements}
+  \songti\zihao{5}
+  \begin{tabular}{ccc}
+    \toprule
+    测量序号 & 长度 $x_i$（mm） & 偏差 $x_i-\bar{x}$（mm） \\
+    \midrule
+    1 & 10.1 & $-0.1$ \\
+    2 & 10.2 & $0.0$ \\
+    3 & 10.3 & $+0.1$ \\
+    \bottomrule
+  \end{tabular}
+\end{table}

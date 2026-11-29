@@ -1,0 +1,19 @@
+南京理工大学本科毕业设计（论文）LaTeX 起稿
+
+版式文件以已有匿名学生模板为基础，沿用本科版 njustThesis 的布局与封面标识。
+基础项目 https://github.com/jiec827/njustThesis
+早期模板 https://code.google.com/archive/p/latex-njust808/
+
+sty/njustUndergrad.cls 和 sty/njustThesis.cfg 添加了当期版式调整，
+保留原作者署名及 LaTeX Project Public License 1.2 或更新版本的许可声明。
+sty/commons.sty 和 sty/custom.sty 保留 GNU GPL v2 声明和作者署名。
+许可文本位于 licenses/。
+
+gbt7714-2025-numeric.bst 由 CTAN 的 gbt7714 v3.1.2 原始源文件生成。
+作为独立的 BibTeX 样式使用，保留原版权说明和 LPPL 1.3c 或更新版本的许可。
+原始源文件及说明 https://ctan.org/pkg/gbt7714
+
+img/logo/njust.pdf 由匿名模板的 img/logo/njust.eps 矢量转换。
+该标识用于论文封面。软件许可与校方对标识的使用要求分别适用。
+
+示例正文、演示读数和虚构条目可作为个人论文的起稿参考。
