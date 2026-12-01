@@ -6,11 +6,17 @@ Nahisage 是一款本地 LaTeX 论文编辑器。你可以在分页纸张上直�
 
 喜欢直观写作，就在纸张上改；需要精细控制，就打开源码。两种方式围绕同一份文档工作，文件仍以 `.tex` 形式保存。
 
-**Windows x64 正式版 v1.1.0 已开放下载。**
+**纳知 Nahisage v2.1.0 正式版已开放下载。**
 
-[下载 Windows x64 安装包](https://github.com/Henrystation/Nahisage/releases/download/v1.1.0/Nahisage-Setup-1.1.0-x64.exe) · [版本说明、已知限制与 SHA-256 校验文件](https://github.com/Henrystation/Nahisage/releases/tag/v1.1.0)
+- [Windows x64 安装器（EXE）](https://github.com/Henrystation/Nahisage/releases/download/v2.1.0/Nahisage-Setup-2.1.0-x64.exe)
+- [Mac Apple 芯片版（ZIP）](https://github.com/Henrystation/Nahisage/releases/download/v2.1.0/Nahisage-2.1.0-mac-arm64.zip)
+- [Mac Intel 版（ZIP）](https://github.com/Henrystation/Nahisage/releases/download/v2.1.0/Nahisage-2.1.0-mac-x64.zip)
 
-建议先使用论文副本体验。安装包未签名。无需提前安装 TeX：软件内提供环境检查和两步安装指引，已有可用环境也可直接接入。请下载 `.exe` 安装包；GitHub 自动生成的 Source code 压缩包仅包含本公开介绍仓库的内容。
+[最新正式版说明](https://github.com/Henrystation/Nahisage/releases/latest) · [v2.1.0 SHA-256 校验表](https://github.com/Henrystation/Nahisage/releases/download/v2.1.0/SHA256SUMS.txt)
+
+Windows 运行下载的 EXE 安装器。Mac 选对应芯片的 ZIP，解压后打开纳知。两种 Mac 包最低需要 macOS 13，均未经 Apple 公证。Windows 安装器未签名。下载后可将文件的 SHA-256 与校验表中的同名条目比对。
+
+建议先使用论文副本体验。软件内提供 TeX 环境检查和两步安装指引，已有可用环境也可直接接入。GitHub 自动生成的 Source code 压缩包仅包含本公开介绍仓库的内容。
 
 ## 南京理工大学 2026 本科毕设模板
 
