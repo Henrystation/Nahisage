@@ -6,13 +6,13 @@ Nahisage 是一款本地 LaTeX 论文编辑器。你可以在分页纸张上直�
 
 喜欢直观写作，就在纸张上改；需要精细控制，就打开源码。两种方式围绕同一份文档工作，文件仍以 `.tex` 形式保存。
 
-**纳知 Nahisage v2.1.0 正式版已开放下载。**
+**纳知 Nahisage v2.1.1 正式版已开放下载。**
 
-- [Windows x64 安装器（EXE）](https://github.com/Henrystation/Nahisage/releases/download/v2.1.0/Nahisage-Setup-2.1.0-x64.exe)
-- [Mac Apple 芯片版（ZIP）](https://github.com/Henrystation/Nahisage/releases/download/v2.1.0/Nahisage-2.1.0-mac-arm64.zip)
-- [Mac Intel 版（ZIP）](https://github.com/Henrystation/Nahisage/releases/download/v2.1.0/Nahisage-2.1.0-mac-x64.zip)
+- [Windows x64 安装器（EXE）](https://github.com/Henrystation/Nahisage/releases/download/v2.1.1/Nahisage-Setup-2.1.1-x64.exe)
+- [Mac Apple 芯片版（ZIP）](https://github.com/Henrystation/Nahisage/releases/download/v2.1.1/Nahisage-2.1.1-mac-arm64.zip)
+- [Mac Intel 版（ZIP）](https://github.com/Henrystation/Nahisage/releases/download/v2.1.1/Nahisage-2.1.1-mac-x64.zip)
 
-[最新正式版说明](https://github.com/Henrystation/Nahisage/releases/latest) · [v2.1.0 SHA-256 校验表](https://github.com/Henrystation/Nahisage/releases/download/v2.1.0/SHA256SUMS.txt)
+[最新正式版说明](https://github.com/Henrystation/Nahisage/releases/latest) · [v2.1.1 SHA-256 校验表](https://github.com/Henrystation/Nahisage/releases/download/v2.1.1/SHA256SUMS.txt)
 
 Windows 运行下载的 EXE 安装器。Mac 选对应芯片的 ZIP，解压后打开纳知。两种 Mac 包最低需要 macOS 13，均未经 Apple 公证。Windows 安装器未签名。下载后可将文件的 SHA-256 与校验表中的同名条目比对。
 
